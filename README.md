@@ -15,16 +15,20 @@ brew install ffmpeg
 sudo apt install ffmpeg
 ```
 
-## 2. Download the script
+### 2. Download the Script
 ```
 curl -O https://raw.githubusercontent.com/joshuawenning/fade_clip/refs/heads/main/fade_clip.sh
 ```
 
-## 3. Make it executable
-`chmod +x fade_clip.sh`
+### 3. Make It Executable
+```
+chmod +x fade_clip.sh
+```
 
 ## Usage
-`fade_clip <inputfile> [fade_duration_seconds] [--verbose]`
+```
+fade_clip <inputfile> [fade_duration_seconds] [--verbose]
+```
 
 ```
 # Quick 1s fade in/out (default)
