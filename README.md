@@ -6,12 +6,19 @@
 
 ## Installation
 ### 1. Install FFmpeg
-(on macOS with Homebrew)
-`brew install ffmpeg`
-(Ubuntu / Debian)
-`sudo apt install ffmpeg`
+**(on macOS with Homebrew)**
+```
+brew install ffmpeg
+```
+**(Ubuntu / Debian)**
+```
+sudo apt install ffmpeg
+```
 
 ## 2. Download the script
+```
+curl -O https://raw.githubusercontent.com/joshuawenning/fade_clip/refs/heads/main/fade_clip.sh
+```
 
 ## 3. Make it executable
 `chmod +x fade_clip.sh`
