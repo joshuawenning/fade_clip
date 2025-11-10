@@ -2,7 +2,7 @@
 > Add fade in/out effects using [FFmpeg](https://www.ffmpeg.org/)
 
 ## What is it?
-`fade_clip.sh` is a simble shell script that automatically adds fade-in and fade-out effects to both the video and audio of a clip using [FFmpeg](https://www.ffmpeg.org/).
+`fade_clip.sh` is a simple shell script that automatically adds fade-in and fade-out effects to both the video and audio of a clip using [FFmpeg](https://www.ffmpeg.org/).
 
 ## Installation
 ### 1. Install FFmpeg
@@ -14,7 +14,7 @@
 ## 2. Download the script
 
 ## 3. Make it executable
-`chmod +x fadeclip.sh`
+`chmod +x fade_clip.sh`
 
 ## Usage
 `fade_clip <inputfile> [fade_duration_seconds] [--verbose]`
